@@ -1,0 +1,44 @@
+# Lurk landscape flow (800x524). Seed preview/fixtures/* into <data>/lurk first.
+# Coordinates include the simulator's 44 px status bar; app height is 480.
+shot lurk-landscape-00
+tap 400 146
+shot lurk-landscape-01
+# Page through the finite snapshot in landscape.
+tap 398 488
+shot lurk-landscape-02
+tap 398 488
+shot lurk-landscape-03
+# Explicit Update offline keeps cache.
+tap 554 488
+shot lurk-landscape-04
+# Mark read -> per-post Keep override.
+tap 710 488
+shot lurk-landscape-05
+tap 400 214
+shot lurk-landscape-06
+# Kept list -> open cached kept snapshot -> back to list -> back to feed.
+tap 463 488
+shot lurk-landscape-07
+tap 400 146
+shot lurk-landscape-08
+tap 398 488
+shot lurk-landscape-09
+tap 398 488
+shot lurk-landscape-10
+# Settings has four rows per page in landscape.
+tap 593 488
+shot lurk-landscape-11
+tap 302 488
+shot lurk-landscape-12
+tap 400 282
+shot lurk-landscape-13
+text "landscape"
+shot lurk-landscape-14
+tap 400 214
+shot lurk-landscape-15
+tap 302 488
+shot lurk-landscape-16
+tap 498 488
+shot lurk-landscape-17
+tap 723 488
+shot lurk-landscape-18

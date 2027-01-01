@@ -1,0 +1,13 @@
+The Quiet Web
+source: https://example.com/quiet-web
+saved: 1797300000
+
+The web was once a place you could leave. You opened a page, read it, and closed the window. Nothing followed you back. This synthetic essay is a reminder that a reading queue can be a small, finite place with an edge.
+
+Saving is not reading. A queue is useful only when it ends. Each article waits on the card until the reader has stopped long enough to finish it. The title, the source, the saved date and the reading time are the whole record: no counters, no streaks, no recommendations.
+
+A slower rhythm looks like this. You copy an article from a computer, the file lands in the inbox folder, and the queue sorts it by its saved time. You pick the first card when there is a quiet moment. The reader remembers the byte position, so closing the app does not lose your place. On the last page, Done moves that one file to archive and returns you to the queue.
+
+Done is a deliberate gesture. It means the article was read, not that it was dismissed. The archive keeps the plain text exactly as it arrived. Nothing is uploaded, nothing is fetched, and the queue works with the card out of the network. Delete is still separate and still asks first.
+
+The point of an editorial queue is restraint. One article at a time is enough. A calm card with a clear state is better than a feed with a pulse. This file is synthetic preview data, not a real saved article.

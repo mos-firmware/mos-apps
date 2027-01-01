@@ -1,0 +1,29 @@
+# Flashcards capture flow — 800x524 compact landscape panel (Reader Make flashcard).
+# Preview-only: uses preview/capture_intent_shim.c with the real app sources and
+# a fresh --data directory; the shim supplies one deterministic pending
+# create-flashcard-draft intent. Drawable app area is 800x480 below status bar.
+#
+# Capture editor widgets match the existing landscape editor coordinates:
+#   Front (400,155), Back (400,253), Deck (400,351),
+#   default chip (110,399), reading chip (303,399), Save (170,482);
+#   home Review (612,137); review Show answer (400,481).
+
+shot fc-capture-landscape-00-prefilled
+tap 110 399
+shot fc-capture-landscape-01-default-chip
+tap 303 399
+shot fc-capture-landscape-02-reading-chip
+tap 400 155
+key end
+text " (from reading)"
+shot fc-capture-landscape-03-edited-front
+tap 400 253
+key end
+text " (annotated)"
+shot fc-capture-landscape-04-edited-back
+tap 170 482
+shot fc-capture-landscape-05-home-saved
+tap 612 137
+shot fc-capture-landscape-06-review-front
+tap 400 481
+shot fc-capture-landscape-07-review-answer

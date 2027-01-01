@@ -1,0 +1,7 @@
+A &amp; B: Notes on Saving
+source: https://notes.example.org/post/1
+saved: 1797200000
+
+Saving and hoarding look similar from the outside. One difference is whether the saved thing is ever opened. A short queue, read once, is a better archive than a long queue read never.
+
+This synthetic note is here to show entity decoding in a title, a source host and a date on a card. Press Done after reading, and it moves to the archive with the rest of the done articles.

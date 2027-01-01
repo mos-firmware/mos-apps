@@ -1,0 +1,34 @@
+# Wikipedia landscape flow, 800x524 screen (the app sees 800x480 below the
+# 44 px simulator status bar). Stage preview/seed/wikipedia into the simulator
+# --data directory first (see preview/README.md). Coordinates include the bar.
+shot wiki-land-00-home
+# Home with no network: History opens the saved-article list.
+tap 714 168
+shot wiki-land-00-recents
+# Saved/offline article opened from Recent.
+tap 400 318
+shot wiki-land-01-recent-article
+key esc
+# Saved search query replays its cached results.
+tap 400 122
+text "Albert Einstein"
+tap 714 122
+shot wiki-land-02-search-results
+# Reader, next page, and the compact 2x4 article menu (all actions fit).
+tap 400 318
+shot wiki-land-03-article-reader
+tap 700 300
+shot wiki-land-04-article-page2
+tap 400 300
+shot wiki-land-05-article-menu
+tap 588 445
+# Second hit has no saved article: offline error state.
+tap 400 390
+shot wiki-land-06-missing-offline
+tap 502 403
+# Clear and search an uncached topic: no-network fetch-error state.
+tap 606 122
+tap 400 122
+text "Fleet weather"
+tap 714 122
+shot wiki-land-07-search-no-network

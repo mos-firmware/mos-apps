@@ -1,0 +1,54 @@
+# Flashcards simulator flow — 800x524 compact landscape panel.
+# Run with a fresh --data directory and --size 800x524 (drawable app area
+# 800x480 below the 44 px simulator status bar; taps use screen coordinates).
+# Coordinates are derived from app.c BuildUi() for this panel; each tap hits a
+# real widget.
+#
+# Home: Add card (525,208), Review (612,137), Cards (525,294),
+# Statistics (612,380); editor Front (400,155), Back (400,253),
+# Deck (400,351), Geo chip (303,399), Save (170,482);
+# review Show answer (400,481), Good (496,481), Done Back (399,481);
+# list/stats Back (400,483).
+
+shot fc-landscape-00-empty
+tap 525 208
+tap 400 155
+text "capital of France"
+tap 400 253
+text "Paris"
+tap 400 351
+text "geo"
+shot fc-landscape-01-editor
+tap 170 482
+shot fc-landscape-02-home-one
+
+tap 525 208
+tap 400 155
+text "2 + 2"
+tap 400 253
+text "4"
+# Pick the Geo deck chip created by the first card.
+tap 303 399
+shot fc-landscape-03-editor-chip
+tap 170 482
+shot fc-landscape-04-home-two
+
+tap 612 137
+shot fc-landscape-05-review-front
+tap 400 481
+shot fc-landscape-06-review-answer
+tap 496 481
+shot fc-landscape-07-review-next
+tap 400 481
+tap 496 481
+shot fc-landscape-08-review-done
+tap 399 481
+shot fc-landscape-09-home-after-review
+
+tap 525 294
+shot fc-landscape-10-cards
+tap 400 483
+tap 612 380
+shot fc-landscape-11-stats
+tap 400 483
+shot fc-landscape-12-home-end

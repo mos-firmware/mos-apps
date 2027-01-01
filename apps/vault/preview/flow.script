@@ -1,0 +1,14 @@
+# Vault portrait flow, 684x1216 (no device access).
+shot vault-00-browse
+tap 508 210
+shot vault-01-daily
+tap 93 1174
+shot vault-02-browse-after-daily
+tap 176 210
+shot vault-03-new
+tap 93 1174
+shot vault-04-browse-after-new
+tap 120 452
+shot vault-05-note
+tap 93 1174
+shot vault-06-browse-after-note

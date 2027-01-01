@@ -1,0 +1,6 @@
+# Wikipedia landscape relaunch, same --data directory as flow-landscape.script.
+shot wiki-land-relaunch-00-home
+tap 714 168
+shot wiki-land-relaunch-00-recents
+tap 400 318
+shot wiki-land-relaunch-01-resumed

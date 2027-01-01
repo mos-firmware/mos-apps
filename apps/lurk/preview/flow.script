@@ -1,0 +1,63 @@
+# Lurk portrait flow (684x1216). Seed preview/fixtures/* into <data>/lurk first.
+# Coordinates include the simulator's 44 px status bar; app height is 1172.
+shot lurk-portrait-00
+# Feed row 0 opens the cached p101 thread (Pages default).
+tap 342 146
+shot lurk-portrait-01
+# Finite page turn within the snapshot.
+tap 340 1180
+shot lurk-portrait-02
+# Explicit Update while offline keeps the cached snapshot.
+tap 473 1180
+shot lurk-portrait-03
+# Back to the feed.
+tap 74 1180
+shot lurk-portrait-04
+# Settings: switch Pages to Scroll.
+tap 507 1180
+shot lurk-portrait-05
+tap 342 146
+shot lurk-portrait-06
+# Back to feed, open the same cached thread in Scroll mode.
+tap 425 1180
+shot lurk-portrait-07
+tap 342 146
+shot lurk-portrait-08
+# Move within the finite snapshot.
+tap 340 1180
+shot lurk-portrait-09
+# Mark read -> per-post Keep following override.
+tap 606 1180
+shot lurk-portrait-10
+tap 342 214
+shot lurk-portrait-11
+# Kept list and its cached snapshot.
+tap 396 1180
+shot lurk-portrait-12
+tap 342 214
+shot lurk-portrait-13
+tap 340 1180
+shot lurk-portrait-14
+tap 340 1180
+shot lurk-portrait-15
+# Feed: default Delete and move on (dismisses and removes the snapshot).
+tap 342 146
+shot lurk-portrait-16
+tap 606 1180
+shot lurk-portrait-17
+tap 342 146
+shot lurk-portrait-18
+# Settings -> Add subreddit with real text input.
+tap 507 1180
+shot lurk-portrait-19
+tap 342 554
+shot lurk-portrait-20
+text "lurktest"
+shot lurk-portrait-21
+tap 342 214
+shot lurk-portrait-22
+tap 425 1180
+shot lurk-portrait-23
+# Close the app cleanly back to the shell.
+tap 618 1180
+shot lurk-portrait-24

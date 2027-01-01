@@ -1,0 +1,16 @@
+build/
+*.elf
+*.mospkg
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+.env
+# Device data: backups and logs can hold Wi-Fi passwords
+*backup*.bin
+*.log

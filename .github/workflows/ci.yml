@@ -1,0 +1,29 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  host-tests:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - run: ./run_tests.sh
+  packages:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    container: espressif/idf:v6.1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - shell: bash
+        run: |
+          . "$IDF_PATH/export.sh"
+          ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mospkg
+          path: dist/*.mospkg

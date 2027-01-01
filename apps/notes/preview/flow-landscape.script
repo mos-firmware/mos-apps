@@ -1,0 +1,68 @@
+# Notes landscape flow, 800x524 (no device access).
+# Seed apps/notes/preview/seed/notes into the simulator --data directory first.
+shot notes-land-00-list
+tap 595 210
+shot notes-land-01-today
+tap 300 300
+text "Landscape body"
+shot notes-land-02-today-typed
+tap 302 482
+shot notes-land-03-today-saved
+tap 107 482
+shot notes-land-04-list-after-today
+tap 205 210
+shot notes-land-05-new
+tap 250 146
+text "Land note"
+tap 300 300
+text "Landscape text"
+shot notes-land-06-new-typed
+tap 302 482
+shot notes-land-07-new-saved
+tap 107 482
+shot notes-land-08-list
+tap 120 452
+shot notes-land-09-quotes-editor
+tap 692 482
+shot notes-land-10-annotations
+tap 107 482
+shot notes-land-11-editor-returned
+tap 497 482
+tap 300 148
+text "river"
+tap 732 148
+shot notes-land-12-search-river
+tap 120 276
+shot notes-land-13-search-open
+tap 497 482
+shot notes-land-14-list-final
+# Shared-notebook seed note (tags/wiki/attachment): search, open, inspect
+# attachment link, append text, Save, Back.
+tap 300 148
+text "Shared notebook"
+tap 732 148
+shot notes-land-15-search-shared
+tap 120 276
+shot notes-land-16-shared-editor
+tap 692 482
+shot notes-land-17-shared-links
+tap 107 482
+shot notes-land-18-shared-editor-returned
+tap 300 300
+key end
+text "Preview edit keeps tags, wiki links and attachments"
+tap 302 482
+shot notes-land-19-shared-saved
+tap 107 482
+shot notes-land-20-list-after-shared
+# Read-only frontmatter seed: open, Save is refused honestly, Cancel.
+tap 300 148
+text "frontmatter"
+tap 732 148
+shot notes-land-21-search-frontmatter
+tap 120 276
+shot notes-land-22-frontmatter-editor
+tap 302 482
+shot notes-land-23-frontmatter-readonly
+tap 497 482
+shot notes-land-24-list-final

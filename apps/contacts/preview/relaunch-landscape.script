@@ -1,0 +1,5 @@
+# Relaunch the app against the data dir used by preview/flow-landscape.script.
+# The saved Ada edit (three numbers) and the deleted Ben must still be there.
+shot contacts-relaunch-land-00-list
+tap 100 250
+shot contacts-relaunch-land-01-card

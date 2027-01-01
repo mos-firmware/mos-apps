@@ -1,0 +1,34 @@
+# Read later landscape flow, 800x524 screen (the app sees 800x480 below the
+# 44 px simulator status bar). Seed apps/readlater/preview/seed/readlater into
+# a fresh simulator --data directory first (see preview/README.md).
+# Coordinates include the status bar.
+shot readlater-land-00-unread
+# Two cards fit on the landscape page; Older walks the queued cards.
+tap 712 434
+shot readlater-land-01-unread-page2
+tap 712 434
+shot readlater-land-02-unread-page3
+# Newer walks back to the first card page.
+tap 88 434
+tap 88 434
+# Open the Done ledger.
+tap 588 142
+shot readlater-land-03-done
+# Back to Unread.
+tap 211 142
+# Open the first card.
+tap 400 222
+shot readlater-land-04-reader
+# Turn one page (right tap zone of the reader canvas).
+tap 700 300
+shot readlater-land-05-reader-page2
+# Back to the Unread queue.
+tap 148 486
+shot readlater-land-06-unread-back
+# Open the Done ledger and tap the first ledger row (done-state toast).
+tap 588 142
+tap 400 207
+shot readlater-land-07-done-toast
+# Back to Unread.
+tap 211 142
+shot readlater-land-08-unread-final

@@ -1,0 +1,18 @@
+# Audiobooks landscape flow, 800x524 panel (the app sees 800x480 below the
+# 44 px simulator status bar). Fresh data directory with the same seed.
+# Library rows: Dune y=172, Loose Tapes y=216, The Quiet Harbor y=260.
+shot audiobooks-land-00-library
+tap 400 260
+wait 2600
+shot audiobooks-land-01-player
+# +30s (598,422), then Pause (598,362).
+tap 598 422
+shot audiobooks-land-02-plus30
+tap 598 362
+shot audiobooks-land-03-paused
+# Library (613,480), then Loose Tapes (second row).
+tap 613 480
+shot audiobooks-land-04-library-again
+tap 400 216
+wait 4300
+shot audiobooks-land-05-fallback

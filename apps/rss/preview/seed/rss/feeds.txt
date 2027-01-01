@@ -1,0 +1,3 @@
+F	https://quietweb.example/feeds/daily.xml	The Quiet Web	1764999000	1	8	
+F	https://fieldnotes.example/rss.xml	Field Notes	1764998500	1	6	
+F	https://morningpaper.example/atom.xml	The Morning Paper	1764998000	1	7	

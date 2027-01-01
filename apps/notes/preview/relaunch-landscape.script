@@ -1,0 +1,19 @@
+# Notes landscape relaunch (same --data directory as flow-landscape.script).
+shot notes-relaunch-land-00-list
+tap 300 148
+text "Land note"
+tap 732 148
+shot notes-relaunch-land-01-search
+tap 120 276
+shot notes-relaunch-land-02-open
+tap 497 482
+shot notes-relaunch-land-03-list
+# The shared-notebook note edited by flow-landscape.script survives a relaunch.
+tap 300 148
+text "Shared notebook"
+tap 732 148
+shot notes-relaunch-land-04-search-shared
+tap 120 276
+shot notes-relaunch-land-05-shared-open
+tap 497 482
+shot notes-relaunch-land-06-list

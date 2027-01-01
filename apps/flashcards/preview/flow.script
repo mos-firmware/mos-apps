@@ -1,0 +1,54 @@
+# Flashcards simulator flow — 684x1216 portrait panel.
+# Run with a fresh --data directory and --size 684x1216 (drawable app area
+# 684x1172 below the 44 px simulator status bar; taps use screen coordinates).
+# Coordinates are derived from app.c BuildUi() for this panel; each tap hits a
+# real widget.
+#
+# Home: Add card (179,752), Review (342,652), Cards (179,861),
+# Statistics (342,970); editor Front (342,208), Back (342,512), Deck (342,816),
+# deck chips Default (99,886) / Geo (260,886), Save (151,1154);
+# review Show answer / Back (342,1150), Good (422,1150);
+# list/stats Back (342,1156).
+
+shot fc-portrait-00-empty
+tap 179 752
+tap 342 208
+text "capital of France"
+tap 342 512
+text "Paris"
+tap 342 816
+text "geo"
+shot fc-portrait-01-editor
+tap 151 1154
+shot fc-portrait-02-home-one
+
+tap 179 752
+tap 342 208
+text "2 + 2"
+tap 342 512
+text "4"
+# Pick the Geo deck chip created by the first card.
+tap 260 886
+shot fc-portrait-03-editor-chip
+tap 151 1154
+shot fc-portrait-04-home-two
+
+tap 342 652
+shot fc-portrait-05-review-front
+tap 342 1150
+shot fc-portrait-06-review-answer
+tap 422 1150
+shot fc-portrait-07-review-next
+tap 342 1150
+tap 422 1150
+shot fc-portrait-08-review-done
+tap 342 1150
+shot fc-portrait-09-home-after-review
+
+tap 179 861
+shot fc-portrait-10-cards
+tap 342 1156
+tap 342 970
+shot fc-portrait-11-stats
+tap 342 1156
+shot fc-portrait-12-home-end

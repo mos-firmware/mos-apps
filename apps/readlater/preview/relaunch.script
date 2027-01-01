@@ -1,0 +1,9 @@
+# Read later portrait relaunch (same --data directory as flow.script).
+# A fresh process must still see the queue and the archived article.
+shot readlater-relaunch-00-unread
+# The Done ledger keeps the article moved in the first flow.
+tap 501 152
+shot readlater-relaunch-01-done
+# Back to Unread.
+tap 182 152
+shot readlater-relaunch-02-unread

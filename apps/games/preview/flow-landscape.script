@@ -1,0 +1,83 @@
+# Games v0.4.0 simulator flow — 800x524 landscape screen (44 px shell status
+# bar; app drawable is 800x480). Coordinates are screen coordinates.
+wait 100
+shot games-landscape-00-menu
+
+# Solitaire: open, draw a card, new game, menu.
+tap 205 164
+wait 50
+shot games-landscape-01-solitaire
+tap 40 153
+wait 50
+shot games-landscape-02-solitaire-draw
+tap 623 408
+tap 623 480
+
+# Minesweeper: open, first safe cell, flag mode toggle, menu.
+tap 205 268
+wait 50
+shot games-landscape-03-mines
+tap 214 310
+wait 50
+shot games-landscape-04-mines-first-tap
+tap 608 208
+wait 50
+shot games-landscape-05-mines-flag-mode
+tap 608 208
+tap 608 378
+
+# Classic Arcade section with landscape panels.
+tap 595 372
+wait 50
+shot games-landscape-06-arcade
+tap 400 155
+wait 50
+shot games-landscape-07-pong
+tap 672 330
+wait 50
+shot games-landscape-08-pong-step
+tap 731 482
+
+tap 400 243
+wait 50
+shot games-landscape-09-dot-chase
+tap 498 276
+wait 50
+shot games-landscape-10-dot-chase-step
+tap 684 480
+
+tap 400 331
+wait 50
+shot games-landscape-11-star-swarm
+tap 579 202
+wait 50
+shot games-landscape-12-star-swarm-fire
+tap 684 480
+tap 400 480
+
+# Chess, Sudoku chooser/grid, Snake in landscape.
+tap 205 372
+wait 50
+shot games-landscape-13-chess
+tap 517 254
+wait 50
+shot games-landscape-14-chess-hint
+tap 698 426
+
+tap 595 164
+wait 50
+shot games-landscape-15-sudoku-chooser
+tap 400 164
+wait 50
+shot games-landscape-16-sudoku-easy
+tap 515 430
+
+tap 595 268
+wait 50
+shot games-landscape-17-snake
+tap 690 284
+wait 50
+shot games-landscape-18-snake-step
+tap 699 480
+wait 50
+shot games-landscape-19-menu

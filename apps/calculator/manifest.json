@@ -1,0 +1,12 @@
+{
+  "id": "calculator",
+  "name": "计算器",
+  "nameEn": "Calculator",
+  "description": "四则运算、百分比、记忆与历史记录",
+  "descriptionEn": "Four-function calculator with percent, memory and history",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "calculator.elf",
+  "permissions": [],
+  "minFirmware": "0.1.0"
+}

@@ -1,0 +1,3 @@
+# The app scans this folder at runtime (app-relative `inbox/`). Articles are
+# .txt/.md files written by mos/tools/send-to-mos: title on line 1, optional
+# source:/saved: lines, then the text. This file keeps the folder in git.

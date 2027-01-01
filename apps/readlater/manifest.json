@@ -1,0 +1,13 @@
+{
+  "id": "readlater",
+  "name": "稍后读",
+  "nameEn": "Read later",
+  "description": "稍后读：一张张安静的文章卡片，读完移到归档，没有信息流",
+  "descriptionEn": "An editorial queue of calm article cards: unread, then done in the archive",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "readlater.elf",
+  "permissions": [],
+  "minFirmware": "0.1.0",
+  "assets": "assets"
+}

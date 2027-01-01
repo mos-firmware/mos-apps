@@ -1,0 +1,13 @@
+# Audiobooks portrait relaunch (same --data directory as flow.script).
+# A fresh process has no service session, so opening the book restores the
+# private per-book stamp: chapter 3 ("Night Watch") at 1:00.
+shot audiobooks-relaunch-00-library
+tap 342 332
+wait 2600
+shot audiobooks-relaunch-01-resumed
+# Dune has a paired text identity sidecar, but the simulator has no mReader
+# book open: read-along stays off and the audio plays.
+tap 605 954
+tap 342 244
+wait 2600
+shot audiobooks-relaunch-02-dune

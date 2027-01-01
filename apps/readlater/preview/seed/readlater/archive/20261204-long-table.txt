@@ -1,0 +1,7 @@
+The Long Table
+source: https://table.example.org/long
+saved: 1796000000
+
+A done article stays on the card in plain text. It is not a notification and it does not open itself. This synthetic archived entry is here to show the Done ledger with more than one row.
+
+Archive entries keep the same file format as the inbox. Only the folder changed when Done moved the file.

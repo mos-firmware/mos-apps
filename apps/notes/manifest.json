@@ -1,0 +1,21 @@
+{
+  "id": "notes",
+  "name": "Notes",
+  "nameEn": "Notes",
+  "description": "Pocket notebook: plain Markdown notes, daily notes and quotes in the public user area",
+  "descriptionEn": "Pocket notebook: plain Markdown notes, daily notes and quotes in the public user area",
+  "version": "0.2.1",
+  "abiVersion": 2,
+  "entry": "notes.elf",
+  "permissions": [
+    "user-read",
+    "user-write"
+  ],
+  "intents": [
+    "open-daily-note",
+    "open-path",
+    "edit-note",
+    "edit-daily-note"
+  ],
+  "minFirmware": "0.1.0"
+}

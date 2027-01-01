@@ -1,0 +1,33 @@
+# Converter preview flow, landscape 800x524 (no device access).
+# The simulator subtracts the 44 px status bar, so the app sees 800x480 while
+# tap coordinates are 800x524 screen coordinates. The lower table rows are
+# expected to be clipped as today. Use fresh data and frame directories.
+shot converter-land-00-length
+# Bench preset: 1 km > mi.
+tap 481 390
+shot converter-land-01-preset-km-mi
+# Temperature rail, then the 100 C > F preset.
+tap 103 312
+tap 481 390
+shot converter-land-02-temperature-100c
+# Mass rail, then 1 lb > g.
+tap 103 236
+tap 481 390
+shot converter-land-03-mass-1lb
+# Data rail, then 1 GB > MiB.
+tap 103 388
+tap 285 390
+shot converter-land-04-data-1gb
+# Time rail, then 1 day > h.
+tap 103 464
+tap 481 390
+shot converter-land-05-time-1day
+# Stepper and editable readout, then Swap.
+tap 748 204
+shot converter-land-06-stepper-2days
+tap 481 204
+key delete
+text 90
+shot converter-land-07-typed-90hours
+tap 702 270
+shot converter-land-08-swap-days

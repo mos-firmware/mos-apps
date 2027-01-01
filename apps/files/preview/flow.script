@@ -1,0 +1,82 @@
+# Files archive/card-catalogue flow, portrait 684x1216 (no device access).
+# Seed apps/files/preview/seed into the simulator --data directory first
+# (see preview/README.md). Coordinates include the 44 px simulator status bar.
+shot files-00-browse
+# Read-only shared library: open default books/welcome.txt, back, return to user.
+tap 448 92
+shot files-01-library
+tap 590 432
+shot files-02-library-read
+tap 585 1164
+tap 448 92
+shot files-03-user-back
+# Browse into the empty archive folder and back Up.
+tap 120 298
+shot files-04-empty-folder
+tap 99 156
+# Plain text opens the calm reading page; Next page then Back.
+tap 120 344
+shot files-05-text-page
+tap 261 1164
+shot files-06-text-next
+tap 585 1164
+# New folder: confirmation Cancel, then existing-name error state.
+tap 261 156
+text inbox
+tap 180 1164
+shot files-07-confirm-newfolder
+tap 504 1164
+shot files-08-cancelled-newfolder
+tap 261 156
+text archive
+tap 180 1164
+shot files-09-error-newfolder-exists
+tap 504 1164
+# Select welcome.txt through Manage; actions card.
+tap 423 156
+tap 120 344
+shot files-10-actions
+# Rename confirmation Cancel (no IO).
+tap 99 1164
+text renamed.txt
+tap 180 1164
+shot files-11-confirm-rename
+tap 504 1164
+# Move error state (missing destination), then valid move confirmation Cancel.
+tap 261 1164
+text missing
+tap 180 1164
+shot files-12-error-move-missing
+tap 504 1164
+tap 261 1164
+text archive
+tap 180 1164
+shot files-13-confirm-move
+tap 504 1164
+# Delete confirmation Cancel (file untouched).
+tap 423 1164
+shot files-14-confirm-delete
+tap 504 1164
+# Execute rename, then move into archive, then delete inside archive.
+tap 99 1164
+text renamed.txt
+tap 180 1164
+tap 180 1164
+shot files-15-renamed
+tap 423 156
+tap 120 344
+tap 261 1164
+text archive
+tap 180 1164
+tap 180 1164
+shot files-16-moved
+tap 120 298
+shot files-17-archive-listing
+tap 423 156
+tap 120 298
+tap 423 1164
+tap 180 1164
+shot files-18-deleted-empty
+tap 99 156
+shot files-19-root-final
+tap 603 92

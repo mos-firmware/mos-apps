@@ -1,0 +1,13 @@
+# Voice Notes empty-folder flow, 684x1216 (no device access).
+# Use a fresh --data directory with <data>/voicenotes/user/voicenotes empty
+# (see README.md); nothing is seeded into user/voicenotes.
+shot voicenotes-empty-00-empty
+tap 342 316
+shot voicenotes-empty-01-recording
+wait 6500
+shot voicenotes-empty-02-elapsed
+tap 96 414
+shot voicenotes-empty-03-paused
+tap 96 414
+tap 261 414
+shot voicenotes-empty-04-finished

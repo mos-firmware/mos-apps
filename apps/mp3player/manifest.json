@@ -1,0 +1,12 @@
+{
+  "id": "mp3player",
+  "name": "音乐",
+  "nameEn": "Music",
+  "description": "本地 MP3 播放器，支持扬声器和耳机",
+  "descriptionEn": "Play MP3s from the SD card and switch between speaker and headphones.",
+  "version": "0.3.1",
+  "abiVersion": 2,
+  "entry": "mp3player.elf",
+  "permissions": ["audio", "user-read"],
+  "minFirmware": "0.1.0"
+}

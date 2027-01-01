@@ -1,0 +1,5 @@
+# The user's vault.
+#
+# Keep this folder empty in git: it is where the notes live on the device.
+# Drop .md files here (or copy them from a PC over USB), and the app will index
+# them. Nothing in apps/vault/ outside this folder is part of the vault.

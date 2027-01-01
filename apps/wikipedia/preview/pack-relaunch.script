@@ -1,0 +1,9 @@
+# Relaunch on the pack-seeded data directory: the home card and its links are
+# still there, and search reaches the pack without network.
+shot wiki-pack-relaunch-00-home
+tap 300 168
+text "harbor"
+tap 592 168
+shot wiki-pack-relaunch-01-results
+tap 300 368
+shot wiki-pack-relaunch-02-article

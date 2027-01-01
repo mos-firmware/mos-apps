@@ -1,0 +1,11 @@
+LURKSTATE	1
+mode	0
+after	0
+age	86400
+cap	25
+interval	0
+source	https://www.reddit.com
+sub	news	0	0
+sub	books	259200	0
+kept	k201	books	1764900000	21	2	1764999000	Kept reading thread
+END

@@ -1,0 +1,7 @@
+A Small Ledger of Attention
+source: https://ledger.example.net/attention
+saved: 1795900000
+
+A ledger is not a scoreboard. It only says which reading was finished. The Done tab lists titles, dates and a done mark, without totals or streaks.
+
+Synthetic preview data for the archive. Delete is not offered from the archive in this version; remove files with Files or a card reader.

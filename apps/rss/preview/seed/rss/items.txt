@@ -1,0 +1,10 @@
+I	a2d15f24a7372100	The Quiet Web	A small daily practice	https://quietweb.example/a-small-daily-practice	1764996000	1764999000	A short morning ritual that keeps the queue finite: pick one thing, read it, close the page.
+I	ad0c8bb07807f49e	Field Notes	Notes from the edge of the map	https://fieldnotes.example/notes-from-the-edge	1764990000	1764999000	Field notes from a week of walking the same route and writing down what changed.
+I	a22a557f4da90967	The Morning Paper	Why we keep a commonplace book	https://morningpaper.example/commonplace-book	1764980000	1764999000	Commonplace books are not archives; they are the lines you keep re-reading.
+I	5a5e1bc4458ff39c	The Quiet Web	The case for reading slowly	https://quietweb.example/reading-slowly	1764950000	1764999000	Slowness is a feature. A digest you can finish in one sitting beats an infinite scroll.
+I	1d104b7912593a99	Field Notes	A walk through the winter garden	https://fieldnotes.example/winter-garden	1764890000	1764999000	Frost on the raised beds, seed catalogues on the table, and the first winter quiet.
+I	8934879bd336f865	Field Notes	Letters in winter	https://fieldnotes.example/letters-in-winter	1764975000	1764999000	Short letters sent while the roads were closed, collected here for the weekend.
+I	dbf0343f1f61d5ef	The Morning Paper	The desk by the window	https://morningpaper.example/desk-by-the-window	1764960000	1764999000	A small desk, one lamp, and the discipline of leaving the phone in another room.
+I	2888463ae6190bf6	The Morning Paper	How a margin note becomes a memory	https://morningpaper.example/margin-note	1764900000	1764999000	The margin is where reading becomes thinking: a note, a date, and a page number.
+I	1a780fbe711edd8c	The Quiet Web	The pleasure of a finished list	https://quietweb.example/finished-list	1764880000	1764999000	The pleasure of a finished list: a finite daily digest, read to the end, then closed.
+I	496ebfcd5ee0cf0f	The Quiet Web	Ten minutes before the day starts	https://quietweb.example/ten-minutes-before-the-day	1764940000	1764999000	Ten quiet minutes before the house wakes, enough for one item and no more.

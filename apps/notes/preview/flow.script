@@ -1,0 +1,74 @@
+# Notes portrait flow, 684x1216 (no device access).
+# Seed apps/notes/preview/seed/notes into the simulator --data directory first
+# (see preview/README.md). Coordinates include the 44 px simulator status bar.
+shot notes-00-list
+# Today opens/creates the daily note; type, save, then return to the list.
+tap 508 210
+shot notes-01-today
+tap 300 400
+text "Preview body text"
+shot notes-02-today-typed
+tap 259 1174
+shot notes-03-today-saved
+tap 93 1174
+shot notes-04-list-after-today
+# Create a quick note (new/edit/save).
+tap 176 210
+shot notes-05-new
+tap 250 146
+text "Preview note"
+tap 300 400
+text "A short synthetic note"
+shot notes-06-new-typed
+tap 259 1174
+shot notes-07-new-saved
+tap 93 1174
+# Open the seeded quote note (newest notes sort above it).
+shot notes-08-list
+tap 120 452
+shot notes-09-quotes-editor
+# Quotes/attachment link view, back, then close the note.
+tap 591 1174
+shot notes-10-annotations
+tap 93 1174
+shot notes-11-editor-returned
+tap 425 1174
+# Search by body text and open the result.
+tap 200 148
+text "river"
+tap 616 148
+shot notes-12-search-river
+tap 120 276
+shot notes-13-search-open
+tap 425 1174
+shot notes-14-list-final
+# Shared-notebook seed note (tags/wiki/attachment): search, open, inspect
+# attachment link, append text, Save, Back.
+tap 200 148
+text "Shared notebook"
+tap 616 148
+shot notes-15-search-shared
+tap 120 276
+shot notes-16-shared-editor
+tap 591 1174
+shot notes-17-shared-links
+tap 93 1174
+shot notes-18-shared-editor-returned
+tap 300 400
+key end
+text "Preview edit keeps tags, wiki links and attachments"
+tap 259 1174
+shot notes-19-shared-saved
+tap 93 1174
+shot notes-20-list-after-shared
+# Read-only frontmatter seed: open, Save is refused honestly, Cancel.
+tap 200 148
+text "frontmatter"
+tap 616 148
+shot notes-21-search-frontmatter
+tap 120 276
+shot notes-22-frontmatter-editor
+tap 259 1174
+shot notes-23-frontmatter-readonly
+tap 425 1174
+shot notes-24-list-final

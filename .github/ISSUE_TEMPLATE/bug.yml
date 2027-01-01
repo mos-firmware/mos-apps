@@ -1,0 +1,33 @@
+name: Bug report
+description: Something crashed, froze or behaved wrongly on your device
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Commit you built, and the app's version if it is an app problem
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      description: Steps in order, starting from a restart if you can. Include which apps you had opened.
+    validations: {required: true}
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: How often does it happen?
+      options: [Every time, Sometimes, Once so far]
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes:
+      label: Serial log
+      description: See docs/DEBUGGING.md in the mos repository. Remove your Wi-Fi name first. Never attach a flash backup.
+      render: text
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Wi-Fi on or off, SD card size, flash layout if not stock, anything unusual

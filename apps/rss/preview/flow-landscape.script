@@ -1,0 +1,39 @@
+# RSS Digest landscape flow, 800x524 screen (the app sees 800x480 below the
+# 44 px simulator status bar). Seed apps/rss/preview/seed/rss into a fresh
+# simulator --data directory as <data>/rss first (see preview/README.md).
+# Coordinates include the status bar.
+shot rss-land-00-queue
+# The queue pages two items at a time; turn to page 2.
+tap 600 407
+shot rss-land-01-queue-page2
+# Back to page 1.
+tap 200 407
+# Open the lead article.
+tap 342 211
+shot rss-land-02-reading
+# Turn one page on the reader.
+tap 600 300
+shot rss-land-03-reading-page2
+# Done returns to the queue without the first item.
+tap 264 456
+shot rss-land-04-queue-after-done
+# Open the Kept archive.
+tap 269 466
+shot rss-land-05-archive
+# Open the first kept item.
+tap 342 199
+shot rss-land-06-kept-reader
+# Back to the archive, then back to the queue.
+tap 108 456
+tap 109 474
+shot rss-land-07-queue-back
+# Finish the edition: open the first item and mark it Done, four times.
+tap 342 211
+tap 264 456
+tap 342 211
+tap 264 456
+tap 342 211
+tap 264 456
+tap 342 211
+tap 264 456
+shot rss-land-08-done-for-today

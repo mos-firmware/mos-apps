@@ -1,0 +1,19 @@
+# Offline pack flow: start on the home suggestion card with an en v2 pack
+# staged at <data>/wikipedia/sd/wikipedia/en.moswiki (see preview/run.sh). No
+# network. The card suggests a pack article and lists links to other articles.
+shot wiki-pack-00-home
+# Tap the suggestion card: opens the suggested pack article (Lantern Library),
+# whose first paragraph links to Harbor Signals.
+tap 342 344
+shot wiki-pack-01-suggested-article
+# Tap the underlined inline link in the article body to hop to another article.
+tap 300 306
+shot wiki-pack-02-link-hop
+# Article menu: Previous article / Home / Back to search.
+tap 342 600
+shot wiki-pack-03-menu
+tap 500 504
+# Back home, then open the home link row directly.
+shot wiki-pack-04-home
+tap 342 524
+shot wiki-pack-05-home-link

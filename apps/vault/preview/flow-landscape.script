@@ -1,0 +1,4 @@
+# Vault landscape flow, 800x524 (no device access).
+shot vault-land-00-browse
+tap 700 120
+shot vault-land-01-browse2

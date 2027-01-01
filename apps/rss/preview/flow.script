@@ -1,0 +1,42 @@
+# RSS Digest portrait flow, 684x1216 screen (the app sees 684x1172 below the
+# 44 px simulator status bar). Seed apps/rss/preview/seed/rss into the
+# simulator --data directory as <data>/rss first (see preview/README.md).
+# Coordinates include the status bar.
+shot rss-00-queue
+# Open the lead article (its text is cached in the seed).
+tap 342 211
+shot rss-01-reading
+# Turn one page on the reader (right two thirds of the body).
+tap 520 500
+shot rss-02-reading-page2
+# Back to the queue.
+tap 108 1148
+shot rss-03-queue-back
+# Open the second item; no page is cached, so the feed summary is shown.
+tap 342 307
+shot rss-04-reading-summary
+# Keep it: it leaves today's queue and joins the Kept archive.
+# Wait out the 4 s toast so the queue frame stays clean.
+tap 420 1148
+wait 4200
+shot rss-05-queue-after-keep
+# Open the archive ledger.
+tap 269 1158
+shot rss-06-archive
+# Open the first kept item (the one just kept by the flow).
+tap 342 199
+shot rss-07-kept-reader
+# Back to the archive, then back to the queue.
+tap 108 1148
+tap 109 1166
+shot rss-08-queue-before-drain
+# Finish today's edition: open the first item and mark it Done, four times.
+tap 342 211
+tap 264 1148
+tap 342 211
+tap 264 1148
+tap 342 211
+tap 264 1148
+tap 342 211
+tap 264 1148
+shot rss-09-done-for-today

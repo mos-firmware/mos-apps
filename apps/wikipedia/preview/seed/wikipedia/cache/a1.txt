@@ -1,0 +1,15 @@
+v1
+lang: en
+title: Albert Einstein
+desc: Synthetic preview entry for the saved-copy reader
+saved: 1797202600
+body:
+== Overview ==
+This is a synthetic preview article about a fictional lighthouse keeper named Ada Mercer. It exists only to exercise the Wikipedia app's saved-copy reader in the desktop simulator. The words are original test text, not an encyclopedia excerpt.
+
+Ada kept a careful logbook at the north tower. Each morning she recorded the wind, the visibility, and the number of ships that passed the reef. On quiet days the pages held only a few lines; on stormy days the ink ran to the margin and she drew small arrows to show where the tide had reached.
+
+== Later years ==
+When the harbour committee replaced the old lamp, Ada stayed on as a keeper for one more winter. She taught two apprentices how to read the weather from the height of the waves and how to trim the wick without waking the sleeping village. Her notebooks were later copied by hand, and the copies became the seed of a small local archive.
+
+The final section of this synthetic entry exists to give the reader several pages to turn. It repeats no real encyclopedia text. It simply records that the tower stood through another season, that the lamp was cleaned each week, and that the keeper checked the glass before every storm. A reader who reaches the end can return to the search screen and open the saved copy from the Recent list again.

@@ -1,0 +1,12 @@
+{
+  "id": "games",
+  "name": "Games",
+  "nameEn": "Games",
+  "description": "单人纸牌、扫雷、国际象棋谜题、数独、贪吃蛇和经典街机",
+  "descriptionEn": "Offline Solitaire, Minesweeper, chess puzzles, Sudoku, Snake and classic arcade games.",
+  "version": "0.5.4",
+  "abiVersion": 2,
+  "entry": "games.elf",
+  "permissions": [],
+  "minFirmware": "0.1.0"
+}

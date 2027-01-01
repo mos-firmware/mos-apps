@@ -1,0 +1,14 @@
+{
+  "id": "lurk",
+  "name": "Lurk",
+  "nameEn": "Lurk",
+  "description": "A finite, text-only reader for public Reddit threads",
+  "descriptionEn": "A finite, text-only reader for public Reddit threads",
+  "version": "0.1.0",
+  "abiVersion": 2,
+  "entry": "lurk.elf",
+  "permissions": [
+    "net"
+  ],
+  "minFirmware": "0.1.0"
+}

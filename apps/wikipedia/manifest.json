@@ -1,0 +1,12 @@
+{
+  "id": "wikipedia",
+  "name": "Wikipedia",
+  "nameEn": "Wikipedia",
+  "description": "搜索并阅读维基百科，支持离线资料包与缓存",
+  "descriptionEn": "Search and read Wikipedia online or from offline SD packs",
+  "version": "0.4.2",
+  "abiVersion": 2,
+  "entry": "wikipedia.elf",
+  "permissions": ["net", "sd-read"],
+  "minFirmware": "0.1.0"
+}

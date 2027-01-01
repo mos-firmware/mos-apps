@@ -1,0 +1,28 @@
+# Timer portrait flow at panel 684x1216 (app area 684x1172 below the 44 px status line).
+# All tap coordinates are screen coordinates: x = app x, y = app y + 44.
+#
+# Portrait layout (684x1172 drawable, pad 34):
+#   header y=34..92: Stopwatch center (322,63), Countdown center (544,63)
+#   clock y=106..457 center (342,281)
+#   state y=467..513, progress rail y=525..700
+#   Start/Reset y=716..856: Start center (224,786), Reset center (540,786)
+#   presets y=872..989 centers x=91,216,341,466,591 (1m center y=931)
+#   custom adjust y=1003..1108: -1m x=298, +1m x=399, -10s x=500, +10s x=601
+# Taps below include the 44 px status offset:
+#   Countdown (544,107), 1m (91,975), +1m (398,1100), Reset (540,830),
+#   Stopwatch (322,107).
+# Start is intentionally not scripted here: the simulator's task_spawn thread
+# outlives dlclose (sim README says threads may touch UI unsafely); timed
+# start/pause/completion behavior is covered by tests/test_timer.c.
+
+shot timer-00
+tap 544 107
+shot timer-01
+tap 91 975
+shot timer-02
+tap 398 1100
+shot timer-03
+tap 540 830
+shot timer-04
+tap 322 107
+shot timer-05

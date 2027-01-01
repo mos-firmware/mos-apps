@@ -1,0 +1,33 @@
+Harbor Signals
+
+Ships entering the harbor exchange short messages with the lighthouse and the
+pilot station. At night the lamps flash in a fixed rhythm, and during the day
+flags and radio carry the same simple instructions from shore to vessel.
+
+== Code flags ==
+
+Each flag stands for a letter or a short phrase. Two flags together can send a
+warning or a request, and a single flag at the masthead can answer a question
+from the shore. Sailors learn the common groups first and the rare ones later.
+
+The pilot boat meets incoming ships outside the breakwater. Its crew reads the
+signal, checks the tide and the weather, and guides the vessel through the
+narrow channel toward the inner quay where the cranes wait.
+
+== Night watch ==
+
+On clear nights the lamp sweeps across the water every few seconds. The keeper
+records the weather in a logbook, trims the wick and watches for any light that
+blinks out of sequence near the reef.
+
+Fog makes every sound seem close. The horn answers from the cliff, and the
+boats reply with their own horns until everyone is safely inside the harbor.
+
+== Echoes ==
+
+The signal station also served as a small weather office. Instruments measured
+wind, rain and temperature, and the morning report was sent along the coast to
+the neighboring ports. Many of those ledgers survive in the lantern library.
+
+A final paragraph about flags and lamps closes the article. It is long enough
+that the reader must turn at least one page to see the end of the text.

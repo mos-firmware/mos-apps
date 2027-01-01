@@ -1,0 +1,7 @@
+Why the Archive Matters
+source: https://library.example.com/archive
+saved: 1797000000
+
+An archive is a promise that a finished thing will still be there. It is not a to-do list with old dates. It is the quiet shelf behind the queue.
+
+The Done tab in this preview lists the archive as a plain ledger. Files stay in archive/ as .txt or .md, readable on a computer. This synthetic entry gives the ledger more than one row to draw.

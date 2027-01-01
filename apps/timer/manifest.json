@@ -1,0 +1,12 @@
+{
+  "id": "timer",
+  "name": "计时器",
+  "nameEn": "Timer",
+  "description": "秒表、倒计时预设与自定义倒计时",
+  "descriptionEn": "Stopwatch, countdown presets and a custom countdown",
+  "version": "0.2.1",
+  "abiVersion": 2,
+  "entry": "timer.elf",
+  "permissions": ["notify", "vibrate", "power"],
+  "minFirmware": "0.1.0"
+}

@@ -1,0 +1,29 @@
+# Calendar simulator flow — 800x524 panel, 44px shell status bar.
+# App drawable is 800x480 (screen y = 44 + app y); the canvas is the left 600x480.
+# Month controls (screen, right column): Prev (700,130), Today (700,283), Next (700,437).
+# Dec 2025 grid: Dec 10 (row 1 col 2) screen (218,237); Dec 6 today (row 0 col 5) screen (464,188).
+# Sheet actions (screen): Back (159,428), Today (441,428),
+# Open/Create day note (159,480), Add voice note (441,480).
+wait 100
+shot calendar-land-00-month
+tap 218 237
+wait 100
+shot calendar-land-01-sheet
+tap 159 480
+wait 100
+shot calendar-land-02-note-sent
+tap 159 428
+wait 100
+shot calendar-land-03-month
+tap 464 188
+wait 100
+shot calendar-land-04-sheet-today
+tap 441 428
+wait 100
+shot calendar-land-05-today
+tap 700 437
+wait 100
+shot calendar-land-06-next
+tap 700 130
+wait 100
+shot calendar-land-07-prev

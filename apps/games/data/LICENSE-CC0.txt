@@ -1,0 +1,26 @@
+CC0 1.0 Universal — Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The chess puzzle data in this directory is a subset of the Lichess open puzzle
+database, published by the Lichess team at https://database.lichess.org/#puzzles.
+
+The export page states:
+
+  "Database exports are released under the Creative Commons CC0 license.
+   Use them for research, commercial purpose, publication, anything you like.
+   You can download, modify and redistribute them, without asking for
+   permission."
+
+To the extent possible under law, the Lichess team has waived all copyright and
+related or neighboring rights to the puzzle database. This work is published
+from France.
+
+The bundled subset (data/lichess-chess-puzzles.csv, and the generated
+puzzles.c) keeps the original PuzzleId, FEN, Moves, Rating, RatingDeviation,
+Popularity, NbPlays, Themes, GameUrl, OpeningTags and DailyDate columns so the
+selection can be audited and re-derived. No changes were made to the chess
+content; the only transformation is selecting rows and splitting "Moves" into
+the setup move and the solution in tools/gen_puzzles.py.
+
+The CC0 legal code is available at:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode

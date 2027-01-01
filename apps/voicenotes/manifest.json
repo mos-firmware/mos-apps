@@ -1,0 +1,20 @@
+{
+  "id": "voicenotes",
+  "name": "Voice Notes",
+  "nameEn": "Voice Notes",
+  "description": "Pocket voice recorder: 16 kHz WAV notes in the public user area with an optional JSON sidecar",
+  "descriptionEn": "Pocket voice recorder: 16 kHz WAV notes in the public user area with an optional JSON sidecar",
+  "version": "0.1.7",
+  "abiVersion": 2,
+  "entry": "voicenotes.elf",
+  "permissions": [
+    "microphone",
+    "audio",
+    "user-read",
+    "user-write"
+  ],
+  "intents": [
+    "attach-voice-note"
+  ],
+  "minFirmware": "0.1.0"
+}

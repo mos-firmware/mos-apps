@@ -1,0 +1,29 @@
+# Audiobooks portrait flow, 684x1216 panel (the app sees 684x1172 below the
+# 44 px simulator status bar). Seed preview/seed/audiobooks into the simulator
+# --data directory as <data>/audiobooks first (preview/run.sh does this).
+# Tap coordinates are screen coordinates (app y + 44).
+shot audiobooks-00-library
+# Library rows: Dune y=244, Loose Tapes y=288, The Quiet Harbor y=332.
+# Open The Quiet Harbor.
+tap 342 332
+wait 2600
+shot audiobooks-01-player
+# Chapter rail rows: 1 y=470, 2 y=514, 3 y=558, 4 y=602.
+# Jump to "Night Watch" (chapter 3).
+tap 342 558
+wait 2600
+shot audiobooks-02-rail-jump
+# Skip forward 30 s twice, then pause: the live position flushes to the stamp.
+tap 281 954
+shot audiobooks-03-plus30
+tap 281 954
+shot audiobooks-04-plus30-again
+tap 281 878
+shot audiobooks-05-paused
+# Back to the library, then open the book.json-less folder (natural fallback).
+# Wait out the 4 s warning toast so the fallback frame is clean.
+tap 605 954
+shot audiobooks-06-library-again
+tap 342 288
+wait 4300
+shot audiobooks-07-fallback

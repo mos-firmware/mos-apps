@@ -1,0 +1,85 @@
+# Games v0.4.0 simulator flow — 684x1216 panel (44 px shell status bar).
+# Coordinates are screen coordinates: screen y = 44 + app drawable y
+# (app drawable is 684x1172). Portrait layouts are used.
+wait 100
+shot games-00-menu
+
+# Solitaire: open, draw one card, deal a fresh game, return to menu.
+tap 342 216
+wait 50
+shot games-01-solitaire
+tap 66 211
+wait 50
+shot games-02-solitaire-draw
+tap 180 1156
+tap 504 1156
+
+# Minesweeper: first safe tap, flag mode, flag a tile, return to menu.
+tap 342 330
+wait 50
+shot games-03-mines
+tap 342 469
+wait 50
+shot games-04-mines-first-tap
+tap 126 1156
+tap 62 189
+wait 50
+shot games-05-mines-flag-mode
+tap 126 1156
+tap 558 1156
+
+# Classic Arcade section -> Pong -> Dot Chase -> Star Swarm.
+tap 342 786
+wait 50
+shot games-06-arcade
+tap 342 236
+wait 50
+shot games-07-pong
+tap 558 656
+wait 50
+shot games-08-pong-step
+tap 504 1156
+
+tap 342 354
+wait 50
+shot games-09-dot-chase
+tap 342 888
+wait 50
+shot games-10-dot-chase-step
+tap 504 1156
+
+tap 342 472
+wait 50
+shot games-11-star-swarm
+tap 342 942
+wait 50
+shot games-12-star-swarm-fire
+tap 504 1156
+tap 342 1156
+
+# Chess puzzles, Sudoku chooser/grid, Snake.
+tap 342 444
+wait 50
+shot games-13-chess
+tap 126 1072
+wait 50
+shot games-14-chess-hint
+tap 558 1156
+
+tap 342 558
+wait 50
+shot games-15-sudoku-chooser
+tap 342 316
+wait 50
+shot games-16-sudoku-easy
+tap 342 1156
+
+tap 342 672
+wait 50
+shot games-17-snake
+tap 436 956
+wait 50
+shot games-18-snake-step
+tap 504 1156
+wait 50
+shot games-19-menu

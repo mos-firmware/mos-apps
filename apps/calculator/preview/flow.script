@@ -1,0 +1,55 @@
+# Calculator v0.2.0 simulator flow — 684x1216 panel (44 px status bar offset).
+# Coordinates below are screen coordinates (app drawable area is 684x1172,
+# offset +44 px vertically). See README.md "Preview coordinates".
+#
+# Portrait layout at 684x1172 drawable:
+#   pad=18, top bar y=18..58, History button x=534..666 (screen center 600,82)
+#   instrument panel x=18..666, y=68..372
+#   keypad 4x6 square keys (117 px, 10 px gaps, 22 px memory gap):
+#     columns centers x=151,278,405,532
+#     row centers (screen y): 490,629,756,883,1010,1137
+#       row0 MC MR M+ M-
+#       row1 C DEL % /
+#       row2 7 8 9 *
+#       row3 4 5 6 -
+#       row4 1 2 3 +
+#       row5 +/- 0 . =
+
+shot calc-00-instrument
+
+# C -> 0 . 1 + 0 . 2 =
+tap 151 629
+tap 278 1137
+tap 405 1137
+tap 151 1010
+tap 532 1010
+tap 278 1137
+tap 405 1137
+tap 278 1010
+tap 532 1137
+shot calc-01-decimal
+
+# History -> recall row 0 ("0.1 + 0.2 = 0.3")
+tap 600 82
+shot calc-02-history
+tap 342 188
+shot calc-03-recall
+
+# C -> 5 / 0 = (error) -> C (recovery)
+tap 151 629
+tap 278 883
+tap 532 629
+tap 278 1137
+tap 532 1137
+shot calc-04-error
+tap 151 629
+shot calc-05-recovered
+
+# Memory: 5 M+ C 3 M+ MR = 8
+tap 278 883
+tap 405 490
+tap 151 629
+tap 405 1010
+tap 405 490
+tap 278 490
+shot calc-06-memory

@@ -1,0 +1,6 @@
+D	20428
+Q	a2d15f24a7372100	The Quiet Web	A small daily practice	https://quietweb.example/a-small-daily-practice	1764996000	A short morning ritual that keeps the queue finite: pick one thing, read it, close the page.
+Q	ad0c8bb07807f49e	Field Notes	Notes from the edge of the map	https://fieldnotes.example/notes-from-the-edge	1764990000	Field notes from a week of walking the same route and writing down what changed.
+Q	a22a557f4da90967	The Morning Paper	Why we keep a commonplace book	https://morningpaper.example/commonplace-book	1764980000	Commonplace books are not archives; they are the lines you keep re-reading.
+Q	5a5e1bc4458ff39c	The Quiet Web	The case for reading slowly	https://quietweb.example/reading-slowly	1764950000	Slowness is a feature. A digest you can finish in one sitting beats an infinite scroll.
+Q	1d104b7912593a99	Field Notes	A walk through the winter garden	https://fieldnotes.example/winter-garden	1764890000	Frost on the raised beds, seed catalogues on the table, and the first winter quiet.

@@ -1,0 +1,20 @@
+# Word-of-the-day words that should also work in Offline mode. The generator
+# skips ones WordNet does not know (petrichor, sonder, liminal).
+serendipity
+petrichor
+ephemeral
+lucid
+resilient
+sonder
+meticulous
+eloquent
+wanderlust
+quixotic
+sonorous
+liminal
+halcyon
+nuance
+tenacity
+kindle
+solitude
+verdant

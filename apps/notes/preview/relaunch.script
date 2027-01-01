@@ -1,0 +1,20 @@
+# Notes portrait relaunch (same --data directory as flow.script).
+shot notes-relaunch-00-list
+tap 200 148
+text "Preview note"
+tap 616 148
+shot notes-relaunch-01-search
+tap 120 276
+shot notes-relaunch-02-open
+tap 425 1174
+shot notes-relaunch-03-list
+# The shared-notebook note edited by flow.script survives a relaunch with its
+# tags, wiki links and attachment line intact.
+tap 200 148
+text "Shared notebook"
+tap 616 148
+shot notes-relaunch-04-search-shared
+tap 120 276
+shot notes-relaunch-05-shared-open
+tap 425 1174
+shot notes-relaunch-06-list

@@ -1,0 +1,41 @@
+# Calendar simulator flow — 684x1216 panel, 44px shell status bar.
+# App drawable is 684x1172 (screen y = 44 + app y).
+# Month controls (screen): Prev (126,1170), Today (342,1170), Next (558,1170).
+# Dec 2025 grid: Dec 10 (row 1 col 2) screen (252,461); Dec 6 today (row 0 col 5) screen (522,344).
+# Sheet actions (screen): Back (188,976), Today (496,976),
+# Open/Create day note (188,1052), Add voice note (496,1052).
+wait 100
+shot calendar-00-month
+# Select Dec 10 and open its day sheet (seeded day note + voice note marker).
+tap 252 461
+wait 100
+shot calendar-01-sheet
+# Submit the day-note intent. The simulator has no handler routing, so the
+# sheet shows its honest pending text and keeps the selected-day sheet open.
+tap 188 1052
+wait 100
+shot calendar-02-note-sent
+# A second request while the first is still pending gives honest pending text,
+# never a false attachment/success claim.
+tap 496 1052
+wait 100
+shot calendar-03-voice-blocked
+# Back closes the sheet and returns to the month/selected day.
+tap 188 976
+wait 100
+shot calendar-04-month
+# Today (Dec 6) carries both a seeded day note and voice-note marker.
+tap 522 344
+wait 100
+shot calendar-05-sheet-today
+# The sheet Today action returns to today and closes the sheet.
+tap 496 976
+wait 100
+shot calendar-06-today
+# Month navigation still works.
+tap 558 1170
+wait 100
+shot calendar-07-next
+tap 126 1170
+wait 100
+shot calendar-08-prev

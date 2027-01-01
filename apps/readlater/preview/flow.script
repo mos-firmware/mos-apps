@@ -1,0 +1,33 @@
+# Read later portrait flow, 684x1216 screen (the app sees 684x1172 below the
+# 44 px simulator status bar). Seed apps/readlater/preview/seed/readlater into
+# the simulator --data directory first (see preview/README.md).
+# Coordinates include the status bar.
+shot readlater-00-unread
+# Open the Done ledger (the archive of finished articles).
+tap 501 152
+shot readlater-01-done
+# Back to Unread.
+tap 182 152
+# Open the first article card.
+tap 342 256
+shot readlater-02-reader
+# Turn one page on the reader canvas (right tap zone).
+tap 600 500
+shot readlater-03-reader-page2
+# Back to the Unread queue.
+tap 129 1178
+shot readlater-04-unread-back
+# Open the first card again and mark it Done: the file moves to archive/.
+tap 342 256
+shot readlater-05-reader-again
+tap 341 1178
+shot readlater-06-unread-after-done
+# The Done ledger now carries the newly archived article.
+tap 501 152
+shot readlater-07-done-after
+# Tap the first ledger row to see the done-state toast.
+tap 300 219
+shot readlater-08-done-toast
+# Back to the Unread queue one last time.
+tap 182 152
+shot readlater-09-unread-final

@@ -1,0 +1,17 @@
+{
+  "id": "flashcards",
+  "name": "闪卡",
+  "nameEn": "Flashcards",
+  "description": "间隔重复、每日复习队列、TSV 导入导出",
+  "descriptionEn": "Spaced repetition with a daily due queue and TSV import/export",
+  "version": "0.3.0",
+  "abiVersion": 2,
+  "entry": "flashcards.elf",
+  "permissions": [
+    "user-read"
+  ],
+  "minFirmware": "0.1.0",
+  "intents": [
+    "create-flashcard-draft"
+  ]
+}

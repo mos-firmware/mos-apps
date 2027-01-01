@@ -1,0 +1,6 @@
+v1
+lang: en
+query: Albert Einstein
+results:
+Albert Einstein	Synthetic preview article saved in this simulator.
+Missing Page	A second hit with no saved article; opens the offline error state.

@@ -1,0 +1,15 @@
+{
+  "id": "contacts",
+  "name": "Contacts",
+  "nameEn": "Contacts",
+  "description": "Offline pocket address book with public vCard storage",
+  "descriptionEn": "Offline pocket address book with public vCard storage",
+  "version": "0.1.1",
+  "abiVersion": 2,
+  "entry": "contacts.elf",
+  "permissions": [
+    "user-read",
+    "user-write"
+  ],
+  "minFirmware": "0.1.0"
+}

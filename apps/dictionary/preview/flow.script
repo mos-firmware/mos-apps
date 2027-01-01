@@ -1,0 +1,23 @@
+# Dictionary / Lexicon preview flow (simulator input script).
+# Runs at --size 684x1216 and --size 800x524. Stage the seed and the
+# preview/sonder.json cache fixture first; see README -> Preview.
+# Coordinates are simulator screen coordinates (44px status bar included).
+shot dict-01-home
+tap 200 210
+text dog
+tap 640 210
+shot dict-02-entry-offline
+tap 250 78
+shot dict-03-history-index
+tap 200 224
+shot dict-04-entry-reopened
+tap 94 78
+shot dict-05-home-after
+tap 200 210
+key end
+key backspace
+key backspace
+key backspace
+text sonder
+tap 640 210
+shot dict-06-entry-cached

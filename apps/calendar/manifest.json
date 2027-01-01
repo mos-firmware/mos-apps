@@ -1,0 +1,12 @@
+{
+  "id": "calendar",
+  "name": "Calendar",
+  "nameEn": "Calendar",
+  "description": "Offline Gregorian month calendar with day sheet and public note/voice markers",
+  "descriptionEn": "Offline Gregorian month calendar with day sheet and public note/voice markers",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "calendar.elf",
+  "permissions": ["user-read", "user-write"],
+  "minFirmware": "0.1.0"
+}

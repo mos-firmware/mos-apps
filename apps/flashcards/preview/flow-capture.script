@@ -1,0 +1,34 @@
+# Flashcards capture flow — 684x1216 portrait panel (Reader Make flashcard).
+# Preview-only: build preview/capture_intent_shim.c with the real app sources;
+# the shim supplies one deterministic pending create-flashcard-draft intent
+# (word "serendipity", definition "finding something\ngood by chance", deck
+# "reading") because the current simulator script has no inbound-intent command.
+# Fresh --data and --size 684x1216 (drawable app area 684x1172 below status bar).
+#
+# Capture editor widgets are the existing editor coordinates:
+#   Front (342,208), Back (342,512), Deck (342,816),
+#   default chip (99,886), reading chip (260,886), Save (151,1154);
+#   home Review (342,652); review Show answer (342,1150).
+
+shot fc-capture-portrait-00-prefilled
+# Select default then the draft's reading deck through the real deck chips.
+tap 99 886
+shot fc-capture-portrait-01-default-chip
+tap 260 886
+shot fc-capture-portrait-02-reading-chip
+# Edit prefilled front and back (single-line fallback keeps \n escaped).
+tap 342 208
+key end
+text " (from reading)"
+shot fc-capture-portrait-03-edited-front
+tap 342 512
+key end
+text " (annotated)"
+shot fc-capture-portrait-04-edited-back
+# Save succeeds -> intent_finish(OK) -> home with the captured card.
+tap 151 1154
+shot fc-capture-portrait-05-home-saved
+tap 342 652
+shot fc-capture-portrait-06-review-front
+tap 342 1150
+shot fc-capture-portrait-07-review-answer

@@ -1,0 +1,12 @@
+{
+  "id": "rss",
+  "name": "今日摘要",
+  "nameEn": "RSS Digest",
+  "description": "每天固定的 RSS/Atom 摘要，读完后即结束",
+  "descriptionEn": "A finite daily digest of RSS/Atom feeds: read today's items, then it is done",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "rss.elf",
+  "permissions": ["net"],
+  "minFirmware": "0.1.0"
+}

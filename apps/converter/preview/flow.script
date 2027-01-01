@@ -1,0 +1,36 @@
+# Converter preview flow, portrait 684x1216 (no device access).
+# Coordinates are screen coordinates and include the 44 px status bar, so the
+# app sees 684x1172. Use fresh data and frame directories (see preview/README.md).
+shot converter-00-length
+# Bench preset: 1 km > mi.
+tap 415 518
+shot converter-01-preset-km-mi
+# Swap keeps the value and reverses the pair.
+tap 599 328
+shot converter-02-swap-mi-km
+# Temperature rail, then the 100 C > F preset.
+tap 92 668
+tap 415 518
+shot converter-03-temperature-100c
+# Mass rail, then 1 lb > g.
+tap 92 457
+tap 415 518
+shot converter-04-mass-1lb
+# Data rail, then 1 GB > MiB.
+tap 92 879
+tap 251 518
+shot converter-05-data-1gb
+# Time rail, then 1 day > h.
+tap 92 1090
+tap 415 518
+shot converter-06-time-1day
+# Stepper and editable readout, then Swap.
+tap 628 243
+tap 628 243
+shot converter-07-stepper-3days
+tap 416 243
+key delete
+text 36
+shot converter-08-typed-36days
+tap 599 328
+shot converter-09-swap-hours

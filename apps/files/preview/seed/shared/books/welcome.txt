@@ -1,0 +1,2 @@
+Shared library preview text.
+Read-only books live here.

@@ -1,0 +1,56 @@
+# Music 0.3.0 simulator flow (684x1216 panel; 44 px status line).
+# Seed data comes from preview/run.sh: user/music/01_Intro.mp3,
+# 02_The_Quiet_Hour.mp3, Albums/03_Deep_Cut.mp3 and Long/Track_01..19.mp3.
+# Tap coordinates are screen coordinates (app y + 44).
+#
+# Library row centers (first page): Albums y=202, Long y=266, 01_Intro y=330,
+# 02_The_Quiet_Hour y=394. Footer: Now playing (130,1113), Settings (340,1113),
+# Refresh (550,1113). Now playing (684x1172 app): Prev (88,948), Play (340,948),
+# Next (592,948), Stop (130,1021), Speaker (341,1021), Library (552,1021),
+# Vol - (76,1087), Vol + (608,1087). Settings Back (340,1151). Up (606,78).
+
+shot music-00
+# Open 01_Intro from the root library and let the service observe PLAYING.
+tap 300 330
+wait 2300
+shot music-01
+# Pause, resume, then step volume down and return to the library.
+tap 340 948
+shot music-02
+tap 340 948
+shot music-03
+tap 76 1087
+shot music-04
+tap 552 1021
+shot music-05
+# Settings shows the same service-owned route and volume.
+tap 340 1113
+shot music-06
+tap 340 1151
+shot music-07
+# Open the album folder and its track.
+tap 300 202
+shot music-08
+tap 300 202
+wait 2300
+shot music-09
+# Back to the root and play 01_Intro from the 2-track owned queue.
+tap 552 1021
+tap 606 78
+tap 300 330
+wait 2300
+shot music-10
+# Queue Next/Prev through the service move the album entry and index.
+tap 592 948
+wait 2300
+shot music-11
+tap 88 948
+wait 2300
+shot music-12
+# Long has 19 tracks: the honest >16 fallback (no partial queue).
+tap 552 1021
+tap 300 266
+shot music-13
+tap 300 202
+wait 2300
+shot music-14

@@ -1,0 +1,82 @@
+# Files archive/card-catalogue flow, landscape 800x524 (no device access).
+# Seed apps/files/preview/seed into the simulator --data directory first
+# (see preview/README.md). Coordinates include the 44 px simulator status bar.
+shot files-land-00-browse
+# Read-only shared library: open default books/welcome.txt, back, return to user.
+tap 554 90
+shot files-land-01-library
+tap 706 367
+shot files-land-02-library-read
+tap 686 478
+tap 554 90
+shot files-land-03-user-back
+# Browse into the empty archive folder and back Up.
+tap 120 276
+shot files-land-04-empty-folder
+tap 113 146
+# Plain text opens the calm reading page; Next page then Back.
+tap 120 322
+shot files-land-05-text-page
+tap 304 478
+shot files-land-06-text-next
+tap 686 478
+# New folder: confirmation Cancel, then existing-name error state.
+tap 304 146
+text inbox
+tap 209 478
+shot files-land-07-confirm-newfolder
+tap 591 478
+shot files-land-08-cancelled-newfolder
+tap 304 146
+text archive
+tap 209 478
+shot files-land-09-error-newfolder-exists
+tap 591 478
+# Select welcome.txt through Manage; actions card.
+tap 495 146
+tap 120 322
+shot files-land-10-actions
+# Rename confirmation Cancel (no IO).
+tap 113 478
+text renamed.txt
+tap 209 478
+shot files-land-11-confirm-rename
+tap 591 478
+# Move error state (missing destination), then valid move confirmation Cancel.
+tap 304 478
+text missing
+tap 209 478
+shot files-land-12-error-move-missing
+tap 591 478
+tap 304 478
+text archive
+tap 209 478
+shot files-land-13-confirm-move
+tap 591 478
+# Delete confirmation Cancel (file untouched).
+tap 495 478
+shot files-land-14-confirm-delete
+tap 591 478
+# Execute rename, then move into archive, then delete inside archive.
+tap 113 478
+text renamed.txt
+tap 209 478
+tap 209 478
+shot files-land-15-renamed
+tap 495 146
+tap 120 322
+tap 304 478
+text archive
+tap 209 478
+tap 209 478
+shot files-land-16-moved
+tap 120 276
+shot files-land-17-archive-listing
+tap 495 146
+tap 120 276
+tap 495 478
+tap 209 478
+shot files-land-18-deleted-empty
+tap 113 146
+shot files-land-19-root-final
+tap 716 90

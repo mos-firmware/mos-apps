@@ -1,0 +1,7 @@
+# Wikipedia portrait relaunch, same --data directory as flow.script. The first
+# run saved the reading position before returning from the article menu.
+shot wiki-relaunch-00-home
+tap 598 220
+shot wiki-relaunch-00-recents
+tap 300 368
+shot wiki-relaunch-01-resumed

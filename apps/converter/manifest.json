@@ -1,0 +1,12 @@
+{
+  "id": "converter",
+  "name": "单位换算",
+  "nameEn": "Converter",
+  "description": "长度、质量、温度、数据量与时间换算",
+  "descriptionEn": "Length, mass, temperature, data size and time conversion",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "converter.elf",
+  "permissions": [],
+  "minFirmware": "0.1.0"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "files",
+  "name": "文件",
+  "nameEn": "Files",
+  "description": "浏览应用数据与共享资料库，查看文本文件",
+  "descriptionEn": "Browse and manage user files; shared library is read-only",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "files.elf",
+  "permissions": [
+    "user-read",
+    "user-write",
+    "shared-storage"
+  ],
+  "minFirmware": "0.1.0"
+}

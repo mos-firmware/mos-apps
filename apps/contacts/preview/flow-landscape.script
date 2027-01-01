@@ -1,0 +1,58 @@
+# Contacts preview flow, landscape 800x524 (no device access).
+# Seed apps/contacts/preview/seed/contacts into the simulator --data directory
+# first (see preview/README.md). Coordinates include the 44 px status bar.
+shot contacts-land-00-list
+# Search by name; the matching row is Cleo Marsh (no phone number).
+tap 256 156
+text cleo
+shot contacts-land-01-search
+key backspace
+key backspace
+key backspace
+key backspace
+# Ada Lovelace has two numbers; select the second, edit, add another and save.
+tap 100 250
+shot contacts-land-02-card-ada
+tap 100 193
+tap 548 162
+shot contacts-land-03-edit-ada
+tap 690 134
+text 5550104
+shot contacts-land-04-edit-added
+tap 724 75
+shot contacts-land-05-saved-card
+tap 71 78
+# Ben Carter: delete confirmation Cancel (file untouched), then confirm delete.
+tap 100 292
+tap 708 162
+shot contacts-land-06-delete-confirm
+tap 204 478
+tap 708 162
+tap 596 478
+shot contacts-land-07-list-after-delete
+# Dana Price stores a decimal number; Dial reports the host's refusal honestly.
+tap 100 334
+shot contacts-land-08-card-dana
+tap 548 86
+shot contacts-land-09-decimal-notice
+tap 71 78
+# Cleo Marsh has no number: Dial reports the unavailable action.
+tap 100 292
+shot contacts-land-10-card-cleo
+tap 548 86
+shot contacts-land-11-no-number-notice
+tap 71 78
+# Eli Long has an over-long TEL; the app refuses to submit it.
+tap 100 377
+tap 548 86
+shot contacts-land-12-long-number-notice
+tap 71 78
+# Ada: a valid Dial shows the pending notice and the still-waiting notice.
+tap 100 250
+tap 548 86
+shot contacts-land-13-intent-pending
+tap 548 86
+shot contacts-land-14-intent-waiting
+tap 71 78
+shot contacts-land-15-final-list
+tap 730 156

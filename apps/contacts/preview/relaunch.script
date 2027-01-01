@@ -1,0 +1,5 @@
+# Relaunch the app against the data dir used by preview/flow.script.
+# The saved Ada edit (three numbers) and the deleted Ben must still be there.
+shot contacts-relaunch-00-list
+tap 123 300
+shot contacts-relaunch-01-card

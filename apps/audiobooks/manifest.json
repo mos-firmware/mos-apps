@@ -1,0 +1,12 @@
+{
+  "id": "audiobooks",
+  "name": "有声书",
+  "nameEn": "Audiobooks",
+  "description": "有声书书架：按书浏览并播放章节 MP3，逐书续听",
+  "descriptionEn": "Audiobook bookplate: a library of chapter MP3 folders with per-book resume",
+  "version": "0.1.1",
+  "abiVersion": 2,
+  "entry": "audiobooks.elf",
+  "permissions": ["audio", "user-read"],
+  "minFirmware": "0.1.0"
+}

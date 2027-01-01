@@ -1,0 +1,15 @@
+{
+  "id": "vault",
+  "name": "笔记库",
+  "nameEn": "Vault",
+  "description": "管理共享 Markdown 笔记，支持标签、双向链接和搜索",
+  "descriptionEn": "Organize shared Markdown notes with folders, tags, backlinks and search. Edit in Notes.",
+  "version": "0.2.1",
+  "abiVersion": 2,
+  "entry": "vault.elf",
+  "permissions": [
+    "user-read",
+    "user-write"
+  ],
+  "minFirmware": "0.1.0"
+}

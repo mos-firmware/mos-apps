@@ -1,0 +1,36 @@
+# Wikipedia portrait flow, 684x1216 screen (the app sees 684x1172 below the
+# 44 px simulator status bar). Stage preview/seed/wikipedia into the simulator
+# --data directory first (see preview/README.md). Coordinates include the bar.
+shot wiki-00-home
+# No network and no pack: the home card explains it; History opens the saved
+# article list.
+tap 598 220
+shot wiki-00-recents
+# Open the saved article from Recent: the simulator has no network, so this is
+# the honest saved/offline reader state.
+tap 300 368
+shot wiki-01-recent-article
+key esc
+# Type a saved query and search: the app replays the cached result set.
+tap 300 168
+text "Albert Einstein"
+tap 592 168
+shot wiki-02-search-results
+# Open the first hit (saved article reader), turn a page, then open the menu.
+tap 300 368
+shot wiki-03-article-reader
+tap 600 600
+shot wiki-04-article-page2
+tap 342 400
+shot wiki-05-article-menu
+tap 500 504
+# Open the second hit: it has no saved article, so the offline error state shows.
+tap 300 440
+shot wiki-06-missing-offline
+tap 502 403
+# Clear the query, search an uncached topic, and see the no-network status.
+tap 474 168
+tap 300 168
+text "Fleet weather"
+tap 592 168
+shot wiki-07-search-no-network

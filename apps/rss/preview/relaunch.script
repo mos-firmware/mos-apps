@@ -1,0 +1,9 @@
+# RSS Digest portrait relaunch (same --data directory as flow.script).
+# A fresh process must still see today's closed edition and the Kept archive.
+shot rss-relaunch-00-done-for-today
+# The archive carries the seeded keeps plus the item kept in the flow.
+tap 269 1158
+shot rss-relaunch-01-archive
+# Open the first kept item; the article text comes from the cache.
+tap 342 199
+shot rss-relaunch-02-kept-reader

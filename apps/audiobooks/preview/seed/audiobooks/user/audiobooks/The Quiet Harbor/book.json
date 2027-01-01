@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "book_id": "quiet-harbor-01",
+  "title": "The Quiet Harbor",
+  "author": "Mara Ellison",
+  "chapters": [
+    { "audio": "qh-01.mp3", "title": "Harbor Light" },
+    { "audio": "qh-02.mp3", "title": "The Breakwater" },
+    { "audio": "qh-03.mp3", "title": "Night Watch" },
+    { "audio": "qh-04.mp3", "title": "First Ferry" }
+  ]
+}

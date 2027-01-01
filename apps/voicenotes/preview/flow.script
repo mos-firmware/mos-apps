@@ -1,0 +1,28 @@
+# Voice Notes portrait flow, 684x1216 (no device access).
+# Seed apps/voicenotes/preview/seed/voicenotes into the simulator --data
+# directory first (see README.md). Coordinates include the 44 px status bar.
+shot voicenotes-00-list
+# Play the newest seeded note, observe STARTING then PLAYING.
+tap 200 492
+shot voicenotes-01-starting
+wait 600
+shot voicenotes-02-playing
+# Stop the explicit playback.
+tap 261 414
+shot voicenotes-03-stopped
+# Play the malformed seeded note and observe ERROR.
+tap 200 587
+wait 300
+shot voicenotes-04-error
+tap 261 414
+# Record, let the service clock advance, pause/resume, then stop.
+tap 342 316
+shot voicenotes-05-recording
+wait 6500
+shot voicenotes-06-recording-elapsed
+tap 96 414
+shot voicenotes-07-paused
+tap 96 414
+shot voicenotes-08-resumed
+tap 261 414
+shot voicenotes-09-finished

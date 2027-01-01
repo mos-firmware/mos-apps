@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "book_id": "dune-01",
+  "title": "Dune",
+  "author": "Frank Herbert",
+  "epub": "books/Dune.txt",
+  "chapters": [
+    { "audio": "01-intro.mp3", "title": "Introduction", "chapter": 0, "offset": 0 },
+    { "audio": "02-arrakis.mp3", "title": "Chapter One - Arrakis", "chapter": 1, "offset": 0 },
+    { "audio": "03-appendix.mp3", "title": "Appendix" }
+  ]
+}

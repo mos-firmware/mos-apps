@@ -1,0 +1,18 @@
+# 800x524 panel; 800x480 drawable. Fifteen-digit single-line regression.
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+tap 502 248
+wait 100
+shot calculator-long-result

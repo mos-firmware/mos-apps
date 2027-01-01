@@ -1,0 +1,5 @@
+# Files app flow: browse, open a folder, return, library, Home relaunch.
+shot files-00-browse
+tap 523 88
+shot files-01-library
+tap 600 260

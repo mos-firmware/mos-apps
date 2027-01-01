@@ -1,0 +1,15 @@
+{
+  "id": "dictionary",
+  "name": "Dictionary",
+  "nameEn": "Dictionary",
+  "description": "离线词典：WordNet 释义、音标、例句与查询历史",
+  "descriptionEn": "A WordNet-backed offline dictionary with online lookup, phonetics, examples and history",
+  "version": "0.2.0",
+  "abiVersion": 2,
+  "entry": "dictionary.elf",
+  "permissions": [
+    "net",
+    "shared-storage"
+  ],
+  "minFirmware": "0.1.0"
+}
